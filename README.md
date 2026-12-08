@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Shivam616550/PA_Sem5/tree/master/0692-top-k-frequent-words) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shivam616550/PA_Sem5/tree/master/0746-min-cost-climbing-stairs) |
 | [0846-hand-of-straights](https://github.com/Shivam616550/PA_Sem5/tree/master/0846-hand-of-straights) |
+| [0879-profitable-schemes](https://github.com/Shivam616550/PA_Sem5/tree/master/0879-profitable-schemes) |
 | [0912-sort-an-array](https://github.com/Shivam616550/PA_Sem5/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/Shivam616550/PA_Sem5/tree/master/0973-k-closest-points-to-origin) |
 | [0989-add-to-array-form-of-integer](https://github.com/Shivam616550/PA_Sem5/tree/master/0989-add-to-array-form-of-integer) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Shivam616550/PA_Sem5/tree/master/0118-pascals-triangle) |
 | [0198-house-robber](https://github.com/Shivam616550/PA_Sem5/tree/master/0198-house-robber) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shivam616550/PA_Sem5/tree/master/0746-min-cost-climbing-stairs) |
+| [0879-profitable-schemes](https://github.com/Shivam616550/PA_Sem5/tree/master/0879-profitable-schemes) |
 ## Memoization
 |  |
 | ------- |
@@ -302,6 +304,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Shivam616550/PA_Sem5/tree/master/0078-subsets) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0879-profitable-schemes](https://github.com/Shivam616550/PA_Sem5/tree/master/0879-profitable-schemes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0879-profitable-schemes](https://github.com/Shivam616550/PA_Sem5/tree/master/0879-profitable-schemes) |
 <!---LeetCode Topics End-->
 
 ## Additional practice solutions
